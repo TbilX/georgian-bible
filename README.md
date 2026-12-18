@@ -351,5 +351,5 @@ Author's note: The author of this work is neither a programmer, nor a coder, nor
 | მონაცემები და ინდექსები (ლექსიკონი, თემატური ინდექსი, label-ების თარგმანი) | CC0 1.0 (`LICENSE-DATA`) |
 | ბიბლიის ტექსტი | მესამე მხარის საკუთრება, არ ექვემდებარება ამ ლიცენზიებს (`NOTICE`) |
 
-> <span style="color:#c0392b;">„უსასყიდლოდ მიგიღიათ და უსასყიდლოდვე გაეცით."</span>
+> <span style="color:#27ae60;">„უსასყიდლოდ მიგიღიათ და უსასყიდლოდვე გაეცით."</span>
 
