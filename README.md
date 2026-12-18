@@ -339,3 +339,15 @@ Colossians 3:10-11
 
 Author's note: The author of this work is neither a programmer, nor a coder, nor a developer, nor an engineer. Technology is only an instrument - but Christ is all and in all.
 
+---
+
+## ლიცენზია / License
+
+| რა | ლიცენზია |
+|---|---|
+| კოდი | MIT (`LICENSE`) |
+| მონაცემები და ინდექსები (ლექსიკონი, თემატური ინდექსი, label-ების თარგმანი) | CC BY-NC-SA 4.0 (`LICENSE-DATA`) |
+| ბიბლიის ტექსტი | მესამე მხარის საკუთრება, არ ექვემდებარება ამ ლიცენზიებს (`NOTICE`) |
+
+ატრიბუციისას მიუთითეთ პროექტის სახელი და ბმული https://web.net.ge.
+
